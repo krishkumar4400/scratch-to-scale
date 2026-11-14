@@ -1,6 +1,0 @@
-*.html
-*.zip
-node_modules
-.env
-*.txt
-orchestration_demo
