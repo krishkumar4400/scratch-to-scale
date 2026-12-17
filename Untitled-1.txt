@@ -1,0 +1,33 @@
+You don't need to be a genius. You need the right roadmap + consistency.
+
+1️⃣ Programming
+Master C++, Java or Python. Learn OOP, recursion, STL/collections & complexity.
+
+2️⃣ DSA 🧠
+Arrays → Strings → Hashing → Linked List → Stack/Queue → Binary Search → Trees → Heaps → Graphs → Greedy → Backtracking → DP.
+
+3️⃣ DSA Patterns 🔥
+Two pointers, Sliding Window, Prefix Sum, Binary Search, BFS/DFS, Backtracking, Greedy, DP & more.
+
+4️⃣ Projects 💻
+Build 2–3 strong real-world projects. Learn APIs, databases, authentication, caching, async processing & scalable architecture.
+
+5️⃣ CS Fundamentals 📚
+DBMS, SQL, OS, Networks, OOP & Computer Architecture.
+
+6️⃣ System Design 🏗️
+Learn caching, load balancing, databases, replication, sharding, queues, microservices & scalability.
+
+7️⃣ Resume + LinkedIn 📄
+Show measurable impact. Highlight strong projects, skills & achievements.
+
+8️⃣ Mock Interviews 🎯
+Practice explaining your approach, writing clean code, complexity analysis & edge cases.
+
+9️⃣ Behavioral Prep 🎤
+Prepare your projects, achievements, failures & leadership stories using the STAR method.
+
+🔟 Apply 🚀
+Use referrals, career pages, LinkedIn & networking. Track applications and keep improving.
+
+ZERO → Programming → DSA → Projects → CS Fundamentals → System Design → Mock Interviews → FAANG 🚀
